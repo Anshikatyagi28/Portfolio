@@ -97,7 +97,7 @@ export default function Hero() {
               variants={fadeInUp}
               className="text-muted-foreground text-base sm:text-lg leading-relaxed max-w-lg mx-auto lg:mx-0 mb-10"
             >
-              BCA Graduate and{" "}
+              BCA Graduate and, currently pursuing MCA,{" "}
               <span className="text-violet-300">MERN Stack Developer</span>{" "}
               passionate about building clean, responsive, and functional web
               applications. Eager to learn, grow, and contribute to real-world
