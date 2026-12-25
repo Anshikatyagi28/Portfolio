@@ -31,7 +31,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-xs">
-              MERN Stack Developer & BCA Graduate. Passionate about building
+              MERN Stack Developer | BCA Graduate, Pursuing MCA. Passionate about building
               clean, full-stack web applications.
             </p>
           </div>
