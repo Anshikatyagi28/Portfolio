@@ -38,6 +38,7 @@ export const TYPED_STRINGS = [
   "MERN Stack Developer",
   "Frontend Developer",
   "BCA Graduate",
+  "Pursuing MCA",
   "React Enthusiast",
   "Aspiring Full Stack Dev",
 ];
