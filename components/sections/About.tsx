@@ -40,7 +40,7 @@ export default function About() {
         <SectionHeading
           eyebrow="About Me"
           title="MERN Stack Developer &"
-          highlight="BCA Graduate"
+          highlight="BCA Graduate, Pursuing MCA"
           description="Turning ideas into clean, functional full-stack web applications."
         />
 
@@ -57,7 +57,7 @@ export default function About() {
                 <p>
                   I&apos;m a recent{" "}
                   <span className="text-violet-300 font-medium">BCA graduate</span>{" "}
-                  and aspiring MERN Stack Developer with a strong passion for building
+                  currently pursuing MCA and an aspiring MERN Stack Developer with a strong passion for building
                   web applications that are clean, functional, and genuinely useful.
                 </p>
                 <p>
@@ -75,7 +75,7 @@ export default function About() {
                 </p>
               </div>
               <div className="flex flex-wrap gap-2 mt-6">
-                {["MERN Stack", "React.js", "Node.js", "MongoDB", "REST APIs", "BCA Graduate"].map((tag) => (
+                {["MERN Stack", "React.js", "Node.js", "MongoDB", "REST APIs", "BCA Graduate","Pursuing MCA"].map((tag) => (
                   <span key={tag} className="px-3 py-1 text-xs font-medium rounded-full bg-violet-500/10 text-violet-300 border border-violet-500/20">
                     {tag}
                   </span>
